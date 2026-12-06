@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+#settings {
+  display: inline-block;
+  text-align: left;
+  background-color: white;
+  border: 1px solid #999;
+  padding: 5px 15px;
+}
+
+label {
+  margin-right: 15px;
+}
+
+input {
+  width: 60px;
+}
+
+canvas {
+  background-color: #ccc;
+  outline: 1px solid black;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button {
+  font-size: 16px;
+  padding: 5px 10px;
+}

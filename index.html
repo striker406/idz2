@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Гра Життя</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Гра Життя</h1>
+<div id="settings">
+<p>
+<label>Ширина поля: <input type="number" id="cols" value="40" min="10" max="80"></label>
+<label>Висота поля: <input type="number" id="rows" value="30" min="10" max="60"></label>
+<button id="sizeBtn">Створити поле</button>
+</p>
+<p>
+<label>Народження (сусідів): <input type="text" id="birth" value="3"></label>
+<label>Виживання (сусідів): <input type="text" id="survive" value="23"></label>
+</p>
+<p>
+<label>Заповнення, %: <input type="number" id="density" value="30" min="0" max="100"></label>
+<label>Швидкість, мс: <input type="number" id="speed" value="200" min="20" max="2000"></label>
+</p>
+</div>
+<br>
+<canvas id="canvas"></canvas>
+<p>Покоління: <span id="gen">0</span></p>
+<p>Живих клітин: <span id="alive">0</span></p>
+<p>
+<button id="randomBtn">Випадкове поле</button>
+<button id="clearBtn">Очистити</button>
+<button id="stepBtn">Крок</button>
+<button id="startBtn">Старт</button>
+<button id="stopBtn">Стоп</button>
+</p>
+<p>Натисніть на клітинку, щоб змінити її стан.</p>
+<script src="script.js"></script>
+</body>
+</html>
